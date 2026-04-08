@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kigali Tourism Guide - Explore the jewel of Africa, Kigali, the capital of Rwanda. Attractions, culture, food, and travel info at a glance.">
+    <meta name="keywords" content="Kigali, Rwanda, Africa travel, Tourism guide, Kigali tourism, travel guide">
+    <title>Discover Kigali - Kigali Tourism Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🌍</span>
+                <span class="logo-text">Discover <span class="accent">Kigali</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#attractions" class="nav-link">Attractions</a></li>
+                <li><a href="#culture" class="nav-link">Culture</a></li>
+                <li><a href="#food" class="nav-link">Food</a></li>
+                <li><a href="#info" class="nav-link">Travel Info</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Book Now</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero.png" alt="Kigali Panorama" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🇷🇼 The Jewel of Africa</div>
+            <h1 class="hero-title">
+                <span class="hero-title-line">Above a Thousand Hills</span>
+                <span class="hero-title-line highlight">Discover Kigali</span>
+            </h1>
+            <p class="hero-subtitle">
+                The cleanest and safest city in Africa, Rwanda's capital Kigali.<br>
+                Rich history, vibrant culture, and breathtaking nature await you.
+            </p>
+            <div class="hero-buttons">
+                <a href="#attractions" class="btn btn-primary">
+                    <span>Explore Attractions</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#info" class="btn btn-secondary">
+                    <span>Travel Info</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="1500">0</span><span class="stat-suffix">m</span>
+                    <span class="stat-label">Elevation</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="24">0</span><span class="stat-suffix">°C</span>
+                    <span class="stat-label">Avg. Temp</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="1.2">0</span><span class="stat-suffix">M+</span>
+                    <span class="stat-label">Population</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to learn more</span>
+            <div class="scroll-indicator">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attractions Section -->
+    <section class="section attractions" id="attractions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Top Attractions</span>
+                <h2 class="section-title">Must-Visit Places in Kigali</h2>
+                <p class="section-desc">Introducing Kigali's iconic spots where history and nature harmonize</p>
+            </div>
+            <div class="attractions-grid">
+                <!-- Card 1 -->
+                <div class="attraction-card featured" id="attraction-1">
+                    <div class="card-image">
+                        <img src="images/gorilla.png" alt="Mountain Gorillas in Volcanoes National Park" loading="lazy">
+                        <div class="card-badge">🦍 Must Visit</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Nature & Wildlife</div>
+                        <h3 class="card-title">Volcanoes National Park</h3>
+                        <p class="card-desc">The place to meet the world's most rare mountain gorillas. The touching gorilla trekking experience unfolding in the dense bamboo forest will be a once-in-a-lifetime experience.</p>
+                        <div class="card-meta">
+                            <span class="meta-item">📍 2hrs from Kigali</span>
+                            <span class="meta-item">⏱️ Half/Full Day</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price-label">Trekking Permit</span>
+                            <span class="price-value">$1,500+</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="attraction-card" id="attraction-2">
+                    <div class="card-image">
+                        <img src="images/memorial.png" alt="Kigali Genocide Memorial" loading="lazy">
+                        <div class="card-badge">🕊️ History</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">History & Memorial</div>
+                        <h3 class="card-title">Genocide Memorial</h3>
+                        <p class="card-desc">A space to remember and mourn the history of the 1994 genocide against the Tutsi. This memorial, delivering a message of peace and reconciliation, gives deep resonance.</p>
+                        <div class="card-meta">
+                            <span class="meta-item">📍 Gisozi Area</span>
+                            <span class="meta-item">⏱️ 2~3 hours</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price-label">Admission</span>
+                            <span class="price-value">Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="attraction-card" id="attraction-3">
+                    <div class="card-image">
+                        <img src="images/market.png" alt="Kimironko Market" loading="lazy">
+                        <div class="card-badge">🛍️ Shopping</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-category">Market & Shopping</div>
+                        <h3 class="card-title">Kimironko Market</h3>
+                        <p class="card-desc">Kigali's largest traditional market. From fresh tropical fruits and spices to handicrafts and traditional fabrics, you can vividly experience Rwanda's daily life and culture.</p>
+                        <div class="card-meta">
+                            <span class="meta-item">📍 Kimironko Area</span>
+                            <span class="meta-item">⏱️ 2~4 hours</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price-label">Admission</span>
+                            <span class="price-value">Free</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- More attractions list -->
+            <div class="more-attractions">
+                <h3 class="more-title">More Attractions</h3>
+                <div class="attractions-list">
+                    <div class="attraction-item">
+                        <span class="item-icon">🏛️</span>
+                        <div class="item-info">
+                            <h4>Kandt House Museum</h4>
+                            <p>A museum where you can learn about Rwanda's natural history</p>
+                        </div>
+                        <span class="item-tag">Education</span>
+                    </div>
+                    <div class="attraction-item">
+                        <span class="item-icon">🌿</span>
+                        <div class="item-info">
+                            <h4>Nyandungu Eco-Park</h4>
+                            <p>A beautiful urban wetland eco-tourism park right in Kigali</p>
+                        </div>
+                        <span class="item-tag">Nature</span>
+                    </div>
+                    <div class="attraction-item">
+                        <span class="item-icon">🏔️</span>
+                        <div class="item-info">
+                            <h4>Mount Kigali</h4>
+                            <p>An observatory point to view the entire city of Kigali</p>
+                        </div>
+                        <span class="item-tag">View</span>
+                    </div>
+                    <div class="attraction-item">
+                        <span class="item-icon">🖼️</span>
+                        <div class="item-info">
+                            <h4>Inema Art Center</h4>
+                            <p>A vibrant gallery featuring works from contemporary Rwandan artists</p>
+                        </div>
+                        <span class="item-tag">Art</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section class="section culture" id="culture">
+        <div class="culture-bg">
+            <img src="images/culture.png" alt="Rwandan Traditional Culture" loading="lazy">
+            <div class="culture-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="culture-content">
+                <div class="section-header light">
+                    <span class="section-tag">Cultural Experience</span>
+                    <h2 class="section-title">Rwanda's Living Culture</h2>
+                    <p class="section-desc">Experience the unique Rwandan culture where thousands of years of tradition blend with modernity</p>
+                </div>
+                <div class="culture-features">
+                    <div class="culture-feature">
+                        <div class="feature-icon">💃</div>
+                        <h3>Intore Dance</h3>
+                        <p>Rwanda's traditional warrior dance. Enjoy the dynamic performance combining bravery and elegance.</p>
+                    </div>
+                    <div class="culture-feature">
+                        <div class="feature-icon">🧺</div>
+                        <h3>Agaseke Baskets</h3>
+                        <p>Traditional basket weaving, a symbol of peace and harmony. Rwanda's stories are embedded in the delicate patterns.</p>
+                    </div>
+                    <div class="culture-feature">
+                        <div class="feature-icon">☕</div>
+                        <h3>Coffee Tours</h3>
+                        <p>Globally recognized Rwandan specialty coffee. Follow the journey of coffee from the farm to the cup.</p>
+                    </div>
+                    <div class="culture-feature">
+                        <div class="feature-icon">🎵</div>
+                        <h3>Umuganda</h3>
+                        <p>Community service held on the last Saturday of every month. Experience Rwanda's remarkable community spirit firsthand.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Section -->
+    <section class="section food" id="food">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Gastronomic Journey</span>
+                <h2 class="section-title">Taste of Kigali</h2>
+                <p class="section-desc">A world of Rwandan cuisine where fresh ingredients and rich flavors harmonize</p>
+            </div>
+            <div class="food-grid">
+                <div class="food-showcase">
+                    <img src="images/food.png" alt="Rwandan Traditional Food" loading="lazy">
+                    <div class="food-showcase-overlay">
+                        <h3>Flavors of Rwanda</h3>
+                        <p>A gastronomic experience blending tradition and modernity</p>
+                    </div>
+                </div>
+                <div class="food-list">
+                    <div class="food-item" id="food-1">
+                        <div class="food-number">01</div>
+                        <div class="food-info">
+                            <h3>Brochettes</h3>
+                            <p>Charcoal-grilled meat skewers, Rwanda's signature street food. Made with beef, goat, or fish, and enjoyed with spicy sauce.</p>
+                            <span class="food-tag">🔥 Street Food</span>
+                        </div>
+                    </div>
+                    <div class="food-item" id="food-2">
+                        <div class="food-number">02</div>
+                        <div class="food-info">
+                            <h3>Ibiharage</h3>
+                            <p>Rwandan bean dish, slow-cooked with various spices. It tastes even better when wrapped and eaten with banana leaves.</p>
+                            <span class="food-tag">🫘 Traditional</span>
+                        </div>
+                    </div>
+                    <div class="food-item" id="food-3">
+                        <div class="food-number">03</div>
+                        <div class="food-info">
+                            <h3>Igisafuria</h3>
+                            <p>A hearty Rwandan stew cooked with various vegetables and meat. Usually eaten with Ugali (cornmeal porridge).</p>
+                            <span class="food-tag">🍲 Main Course</span>
+                        </div>
+                    </div>
+                    <div class="food-item" id="food-4">
+                        <div class="food-number">04</div>
+                        <div class="food-info">
+                            <h3>Rwandan Coffee</h3>
+                            <p>Specialty grade Arabica coffee grown in highlands above 1,500m. Characterized by fruity and chocolate notes.</p>
+                            <span class="food-tag">☕ Drinks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant Recommendations -->
+            <div class="restaurants">
+                <h3 class="restaurants-title">Recommended Restaurants</h3>
+                <div class="restaurant-cards">
+                    <div class="restaurant-card">
+                        <div class="restaurant-rank">⭐</div>
+                        <h4>Heaven Restaurant</h4>
+                        <p>Rooftop restaurant with beautiful views of downtown Kigali</p>
+                        <span class="restaurant-price">$$$</span>
+                    </div>
+                    <div class="restaurant-card">
+                        <div class="restaurant-rank">⭐</div>
+                        <h4>Repub Lounge</h4>
+                        <p>Modern African fusion dining with a great ambiance</p>
+                        <span class="restaurant-price">$$$</span>
+                    </div>
+                    <div class="restaurant-card">
+                        <div class="restaurant-rank">⭐</div>
+                        <h4>Brachetto Restaurant</h4>
+                        <p>Authentic Italian cuisine infused with Rwandan flair</p>
+                        <span class="restaurant-price">$$</span>
+                    </div>
+                    <div class="restaurant-card">
+                        <div class="restaurant-rank">⭐</div>
+                        <h4>Inzora Rooftop</h4>
+                        <p>Kigali's best sunset views served with premium cocktails</p>
+                        <span class="restaurant-price">$$</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Info Section -->
+    <section class="section info" id="info">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Travel Info</span>
+                <h2 class="section-title">Preparing for Kigali</h2>
+                <p class="section-desc">All the practical information you need to know for your trip</p>
+            </div>
+            <div class="info-grid">
+                <div class="info-card" id="info-visa">
+                    <div class="info-icon">🛂</div>
+                    <h3>Visa Information</h3>
+                    <ul class="info-list">
+                        <li>Many passports eligible for Visa on Arrival</li>
+                        <li>30-Day Tourist Visa: $50 (varies by country)</li>
+                        <li>East Africa Tourist Visa: $100 (3 countries)</li>
+                        <li>Apply online via Irembo recommended</li>
+                    </ul>
+                </div>
+                <div class="info-card" id="info-transport">
+                    <div class="info-icon">✈️</div>
+                    <h3>Transportation</h3>
+                    <ul class="info-list">
+                        <li>Kigali International Airport (KGL)</li>
+                        <li>Direct flights to EU and Middle East</li>
+                        <li>City transit: Motos (motorcycle taxis)</li>
+                        <li>Car rental & guided tours recommended</li>
+                    </ul>
+                </div>
+                <div class="info-card" id="info-weather">
+                    <div class="info-icon">🌤️</div>
+                    <h3>Weather & Best Time</h3>
+                    <ul class="info-list">
+                        <li>Avg Temp: 19~27°C (Pleasant year-round)</li>
+                        <li>Dry Season: Jun~Sep, Dec~Feb (Best)</li>
+                        <li>Rainy Season: Mar~May, Oct~Nov</li>
+                        <li>Gorilla Trekking: Best during dry season</li>
+                    </ul>
+                </div>
+                <div class="info-card" id="info-safety">
+                    <div class="info-icon">🛡️</div>
+                    <h3>Safety & Health</h3>
+                    <ul class="info-list">
+                        <li>One of the safest cities in Africa</li>
+                        <li>Yellow fever vaccine certificate required</li>
+                        <li>Malaria prophylaxis recommended</li>
+                        <li>Plastic bags strictly prohibited (Law)</li>
+                    </ul>
+                </div>
+                <div class="info-card" id="info-money">
+                    <div class="info-icon">💰</div>
+                    <h3>Money & Costs</h3>
+                    <ul class="info-list">
+                        <li>Currency: Rwandan Franc (RWF)</li>
+                        <li>1 USD ≈ 1,290 RWF</li>
+                        <li>Hotels: $30~$200+/night</li>
+                        <li>Meals: $5~$30/meal</li>
+                    </ul>
+                </div>
+                <div class="info-card" id="info-language">
+                    <div class="info-icon">🗣️</div>
+                    <h3>Language & Etiquette</h3>
+                    <ul class="info-list">
+                        <li>Official: Kinyarwanda, English, French</li>
+                        <li>Hello: "Muraho"</li>
+                        <li>Thank you: "Murakoze"</li>
+                        <li>Passing items with both hands (Respect)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Quick Tips -->
+            <div class="quick-tips">
+                <h3 class="tips-title">💡 Travel Quick Tips</h3>
+                <div class="tips-grid">
+                    <div class="tip">
+                        <span class="tip-number">01</span>
+                        <p>Do not bring plastic bags into the country. They are banned by law in Rwanda for the environment.</p>
+                    </div>
+                    <div class="tip">
+                        <span class="tip-number">02</span>
+                        <p>Book your Gorilla trekking permits at least 3 to 6 months in advance as they sell out fast.</p>
+                    </div>
+                    <div class="tip">
+                        <span class="tip-number">03</span>
+                        <p>If you take a Moto (motorcycle taxi), always make sure to wear the passenger helmet provided.</p>
+                    </div>
+                    <div class="tip">
+                        <span class="tip-number">04</span>
+                        <p>Don't leave without tasting Rwandan coffee. You can buy top-tier beans at very reasonable prices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tag">Book Your Trip</span>
+                    <h2 class="contact-title">Let's Plan Your<br>Kigali Adventure</h2>
+                    <p class="contact-desc">
+                        From custom itineraries to gorilla trekking reservations,<br>
+                        we help you with everything for your perfect trip.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">info@discoverkigali.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+250 788 123 456</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <span class="contact-label">Address</span>
+                                <span class="contact-value">KG 9 Ave, Kigali, Rwanda</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="travel-date">Expected Travel Date</label>
+                        <input type="date" id="travel-date" name="travel-date">
+                    </div>
+                    <div class="form-group">
+                        <label for="travelers">Number of Travelers</label>
+                        <select id="travelers" name="travelers">
+                            <option value="">Please Select</option>
+                            <option value="1">1 (Solo Travel)</option>
+                            <option value="2">2 (Couple)</option>
+                            <option value="3-4">3~4 (Small Group)</option>
+                            <option value="5+">5+ (Large Group)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">How can we help?</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about what kind of trip you are planning..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span>Send Inquiry</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">🌍</span>
+                        <span class="logo-text">Discover <span class="accent">Kigali</span></span>
+                    </a>
+                    <p class="footer-desc">
+                        Above a thousand hills, the jewel of Africa, Kigali.<br>
+                        We are with you on your special journey.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="YouTube">🎬</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#attractions">Top Attractions</a></li>
+                            <li><a href="#culture">Cultural Experience</a></li>
+                            <li><a href="#food">Gastronomic Journey</a></li>
+                            <li><a href="#info">Travel Info</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Tours</h4>
+                        <ul>
+                            <li><a href="#">Gorilla Trekking</a></li>
+                            <li><a href="#">Kigali City Tour</a></li>
+                            <li><a href="#">Coffee Farm Tour</a></li>
+                            <li><a href="#">Safari Package</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Travel Insurance</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Discover Kigali. All rights reserved. 🇷🇼</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
